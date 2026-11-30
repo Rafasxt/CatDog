@@ -2,32 +2,35 @@
 using UnityEngine;
 using TMPro;
 
+// Atualiza as vidas e mostra a tela de Game Over.
 public class InterfaceVidas : MonoBehaviour
 {
-    // Controlador das regras do jogo
-    public GameManager gameManager;
+    [Header("Objetos da interface")]
 
-    // Texto que mostra somente o numero de vidas
+    // Script que controla as regras e as vidas.
+    public GameController gameController;
+
+    // Texto onde aparece a quantidade de vidas.
     public TextMeshProUGUI numeroVidas;
 
-    // Objeto que contem a mensagem de fim de jogo
+    // Painel que aparece quando o jogo termina.
     public GameObject gameOver;
 
     void Update()
     {
-        // Verifica se as referencias foram configuradas
-        if (gameManager == null || numeroVidas == null)
-        {
+        // Sem essas referencias, nao podemos atualizar.
+        if (gameController == null || numeroVidas == null)
             return;
-        }
 
-        // Atualiza somente o numero de vidas
-        numeroVidas.text = gameManager.vidas.ToString();
+        // Pega as vidas do GameManager e mostra na tela.
+        // ToString transforma o numero em texto.
+        numeroVidas.text = gameController.vidas.ToString();
 
-        // Mostra o GameOver quando a partida termina
+        // Mostra o Game Over somente quando necessario.
         if (gameOver != null)
         {
-            gameOver.SetActive(gameManager.jogoTerminou);
+            // True = aparece. False = fica escondido.
+            gameOver.SetActive(gameController.jogoTerminou);
         }
     }
 }
