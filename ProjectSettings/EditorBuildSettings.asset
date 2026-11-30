@@ -11,4 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/GameScene_RNA.unity
     guid: 5682bed780bfbc04eb1919c96d5e6bc6
+  - enabled: 1
+    path: Assets/Scenes/MenuInicial.unity
+    guid: a91d6dc2e0f836a4ebfeb83ad46e3cae
   m_configObjects: {}
