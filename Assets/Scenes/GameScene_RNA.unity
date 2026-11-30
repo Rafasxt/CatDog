@@ -2454,7 +2454,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 6372707816237659499, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
   m_PrefabInstance: {fileID: 8986646603431664216}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &6574872497125974535
+--- !u!114 &6574872497125974545
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2463,23 +2463,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 170320099607841093}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3a5c9d521e5ef4759a8246a07d52221e, type: 3}
+  m_Script: {fileID: 11500000, guid: b0c56c2476b99b34291c29fda9656042, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  DecisionPeriod: 5
-  TakeActionsBetweenDecisions: 1
---- !u!114 &6574872497125974536
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 170320099607841093}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4381c1d46f18ea34c929b88018ddba4f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
+  velocidade: 2.5
+  tempoMudanca: 1.5
+  limiteX: 4.5
+  limiteY: 4.5
 --- !u!1 &6911966427929522667 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8651754712760603239, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
@@ -2525,6 +2515,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1026652937781274337, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
       propertyPath: m_AngularDrag
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1026652937781274337, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
+      propertyPath: m_Interpolate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1026652937781274337, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2874948087284381074, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3710797344253657644, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
@@ -2688,10 +2690,11 @@ PrefabInstance:
       value: Env New
       objectReference: {fileID: 0}
     m_RemovedComponents:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
     - {fileID: 3985391945423049173, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
     - {fileID: 8065704800552712122, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
-    - {fileID: 8123917210280746277, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
-    - {fileID: 8233819834919508179, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
     m_RemovedGameObjects:
     - {fileID: 8248010640328361741, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
     - {fileID: 477583796170050901, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
@@ -2759,11 +2762,8 @@ PrefabInstance:
       addedObject: {fileID: 593402652}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6372707816237659499, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
-      insertIndex: 3
-      addedObject: {fileID: 6574872497125974536}
-    - targetCorrespondingSourceObject: {fileID: 6372707816237659499, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 6574872497125974535}
+      addedObject: {fileID: 6574872497125974545}
     - targetCorrespondingSourceObject: {fileID: 8651754712760603239, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7473048719406451072}
