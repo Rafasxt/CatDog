@@ -121,7 +121,7 @@ Os scripts foram separados por responsabilidade para facilitar a organização d
 
 Acesse a versão WebGL publicada no Unity Play:
 
-**[Jogar no Unity Play](COLE_AQUI_O_LINK_DO_JOGO)**
+**[Jogar no Unity Play](https://play.unity.com/en/games/5d520381-08e3-4782-ac6a-6db272c13583/catdogwebgl)**
 
 ### Pelo Unity
 
@@ -136,8 +136,7 @@ A cena principal do jogo é `GameScene_RNA`.
 
 ## 🔗 Links
 
-- **Jogo no Unity Play:** [Acessar jogo](COLE_AQUI_O_LINK_DO_JOGO)
-- **Código-fonte no GitHub:** [Acessar repositório](COLE_AQUI_O_LINK_DO_REPOSITORIO)
+- **Jogo no Unity Play:** [Acessar jogo](https://play.unity.com/en/games/5d520381-08e3-4782-ac6a-6db272c13583/catdogwebgl)
 - **Link do youtube:** [Acessar vídeo](https://youtu.be/dztpTNOWvhs))
 ---
 
