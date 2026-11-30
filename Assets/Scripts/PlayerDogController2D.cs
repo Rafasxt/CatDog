@@ -3,35 +3,65 @@ using UnityEngine;
 
 public class DogController2D : MonoBehaviour
 {
-    // Define a velocidade do cachorro
     public float velocidade = 4f;
 
-    // Guarda o componente de fisica do cachorro
     private Rigidbody2D corpo;
-
-    // Guarda a direcao do movimento
     private Vector2 direcao;
+
+    // Referencia ao controlador de vidas
+    private GameManager gameManager;
+
+    // Guarda a posicao inicial do cachorro
+    private Vector3 posicaoInicial;
 
     void Awake()
     {
         corpo = GetComponent<Rigidbody2D>();
+
+        gameManager = FindObjectOfType<GameManager>();
+
+        posicaoInicial = transform.position;
     }
 
     void Update()
     {
-        // Le as teclas A, D ou setas horizontais
-        float horizontal = Input.GetAxisRaw("Horizontal");
+        if (gameManager != null && gameManager.jogoTerminou)
+        {
+            direcao = Vector2.zero;
+            return;
+        }
 
-        // Le as teclas W, S ou setas verticais
+        float horizontal = Input.GetAxisRaw("Horizontal");
         float vertical = Input.GetAxisRaw("Vertical");
 
-        // Define a direcao sem acelerar nas diagonais
         direcao = new Vector2(horizontal, vertical).normalized;
     }
 
     void FixedUpdate()
     {
-        // Aplica a velocidade ao cachorro
+        if (gameManager != null && gameManager.jogoTerminou)
+        {
+            corpo.velocity = Vector2.zero;
+            return;
+        }
+
         corpo.velocity = direcao * velocidade;
+    }
+
+    void OnCollisionEnter2D(Collision2D colisao)
+    {
+        // Verifica se o objeto tocado e o gato
+        if (colisao.gameObject.name == "Agent")
+        {
+            if (gameManager != null)
+            {
+                gameManager.PerderVida();
+            }
+
+            // Para o movimento e separa os personagens
+            corpo.velocity = Vector2.zero;
+            direcao = Vector2.zero;
+            transform.position = posicaoInicial;
+        }
     }
 }
