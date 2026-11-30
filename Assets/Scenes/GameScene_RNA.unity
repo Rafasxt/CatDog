@@ -2492,11 +2492,6 @@ MonoBehaviour:
   moveSpeed: 6
   spawnAreaMin: {x: -3.5, y: -3.5}
   spawnAreaMax: {x: 3.5, y: 3.5}
---- !u!4 &6574872497125974540 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6400760867276228927, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
-  m_PrefabInstance: {fileID: 8986646603431664216}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &6911966427929522667 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8651754712760603239, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
@@ -2507,21 +2502,19 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7900172486579938829, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
   m_PrefabInstance: {fileID: 8986646603431664216}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &7473048719406451074
+--- !u!114 &7473048719406451072
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6911966427929522667}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f1f9dc2e61aae6f4c88f1c606e2940e3, type: 3}
+  m_Script: {fileID: 11500000, guid: 5209939ed0c78994e9f1bb34a02507fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  agentTarget: {fileID: 6574872497125974540}
-  moveSpeed: 4
-  arenaHalfSize: 5
+  velocidade: 4
 --- !u!4 &7609322617911292191 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4117073012571699671, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
@@ -2575,6 +2568,14 @@ PrefabInstance:
     - target: {fileID: 4730922819099247114, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
       propertyPath: m_AngularDrag
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4730922819099247114, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
+      propertyPath: m_Interpolate
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4730922819099247114, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6491638998836137054, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
       propertyPath: m_TagString
@@ -2711,6 +2712,8 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 3985391945423049173, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
     - {fileID: 8065704800552712122, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
+    - {fileID: 8123917210280746277, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
+    - {fileID: 8233819834919508179, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
     m_RemovedGameObjects:
     - {fileID: 8248010640328361741, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
     - {fileID: 477583796170050901, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
@@ -2784,8 +2787,8 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 6574872497125974535}
     - targetCorrespondingSourceObject: {fileID: 8651754712760603239, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
-      insertIndex: 3
-      addedObject: {fileID: 7473048719406451074}
+      insertIndex: -1
+      addedObject: {fileID: 7473048719406451072}
   m_SourcePrefab: {fileID: 100100000, guid: 0a7aff598a5d802449b867dda6afc795, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
